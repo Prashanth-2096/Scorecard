@@ -1,0 +1,54 @@
+.table-container {
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 200px;
+}
+
+/* .ag-theme-quartz {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+} */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+.table-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.table-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.export-btn,
+.refresh-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.export-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.export-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.refresh-btn {
+  background-color: #2196F3;
+  color: white;
+}

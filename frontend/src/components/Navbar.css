@@ -1,0 +1,135 @@
+.navbar {
+  height: 50px;
+  background-color: #363062;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+
+.logo img {
+  height: 100%;
+  font-size:larger;
+  width: auto;
+  cursor: pointer;
+  object-fit: contain;
+  display: block;
+}
+
+.navheader{
+  color: white ;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-wrapper {
+  position: relative;
+  right: 0;
+  display: inline-block;
+  outline: none;
+}
+
+.profile {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.profile:hover {
+  background-color: #f0f0f0;
+}
+
+.profile i.fa-user {
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+/* Dropdown appears below the profile */
+.dropdown {
+  position: absolute;
+  top: calc(100%); /* 8px below the profile */
+  right: 0;
+  min-width: 250px;
+  min-height: 60px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  padding: 12px;
+  z-index: 2000px;
+}
+
+.dropdown .email {
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+  color: #2c3e50;
+  word-break: break-word;
+}
+
+.logout-btn {
+  background-color: #e53e3e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 500;
+}
+
+.logout-btn:hover {
+  background-color: #c53030;
+}
+
+.admin-btn {
+  background-color: #4ce53e;
+  color: white;
+  border: none;
+  margin-bottom: 4px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 500;
+}
+
+.admin-btn:hover {
+  background-color: #248531;
+}
+
+.add-btn-wrapper {
+  margin-right: 80px;
+  position: fixed;
+  right: 0;
+}
+
+.add-data-btn {
+  background-color: #0084ff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-data-btn:hover {
+  background-color: #005bb5;
+}

@@ -1,0 +1,106 @@
+/* Wrapper */
+.phase0-wrapper {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ✅ Ensures full screen at least, but can grow */
+  padding-bottom: 2rem; /* Optional: breathing space at the bottom */
+
+}
+
+/* Tabs Container */
+.phase0-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #ccc;
+}
+
+/* Individual Tab */
+.phase0-tab {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Active Tab */
+.phase0-tab.active {
+  color: #363062;
+  font-weight: bold;
+  border-bottom-color: #363062;
+  background-color: #e5e5ff;
+}
+
+.phase0-weektabs {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 1rem;
+  /* border-bottom: 3px solid #363062; */
+}
+
+/* Individual Tab */
+.phase0-weektab {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  border-top: 3px solid #ebebeb;
+  border-right: 3px solid #ebebeb;
+  border-left: 3px solid #ebebeb;
+  transition: all 0.3s ease;
+}
+
+.phase0-weektab:hover{
+  background-color: #ebebeb;
+}
+
+/* Active Tab */
+.phase0-weektab.active {
+  color: #363062;
+  font-weight: bold;
+  border: 3px solid transparent;
+  border-bottom-color: #363062;
+}
+
+/* Content Area */
+.phase0-content {
+  margin-top: 1rem;
+}
+
+
+/* Legend Styles */
+.legend-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.legend-label {
+  color: #363062;
+}
+
+.legend-box {
+  padding: 0.5rem 1rem;
+}
+
+.legend-pass {
+  background-color: #d4edda;
+  color: green;
+}
+
+.legend-fail {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.legend-derived {
+  background-color: #e5e5ff;
+  color: #363062;
+}
+

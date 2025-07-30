@@ -1,0 +1,209 @@
+/* Container for the entire section */
+.extrenship-wrapper {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100vh; 
+
+}
+
+.Top-batch-bar {
+  display: flex;
+  position: sticky;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+.batch-tabs {
+  display: flex;
+  gap: 1rem;
+}
+
+.batch-tab {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.batch-tab.active {
+  color: #363062;
+  font-weight: bold;
+  border-bottom-color: #363062;
+  background-color: #e5e5ff;
+}
+
+.Date-update {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #666;
+}
+
+
+.externship-note {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-left: 4px solid #363062;
+  border-radius: 4px;
+}
+
+
+.externship-formulas-row {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.formula-box {
+  border: 1px solid #f6f7fb;
+  background: #fcfcfe;
+  padding: 1rem;
+  font-size: 1rem;
+  color: #2a2a2a;
+  min-width: 300px;
+}
+
+.overall {
+  flex-basis: 100%;
+}
+
+.formula-inline {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.formula-numerator,
+.formula-denominator {
+  text-align: center;
+  font-family: 'Courier New', monospace;
+}
+
+.formula-line {
+  border-top: 2px solid #444;
+  width: 100%;
+  margin: 2px 0;
+}
+/* Legend Styles */
+.legend-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.legend-label {
+  font-weight: bold;
+  color: #363062;
+}
+
+.legend-box {
+  padding: 0.5rem 1rem;
+  border: 1px solid;
+}
+
+.legend-pass {
+  background-color: #d4edda;
+  color: green;
+}
+
+.legend-fail {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.legend-derived {
+  background-color: #e5e5ff;
+  color: #363062;
+}
+
+/* AG Grid container */
+.ag-grid-container {
+  flex-grow: 1; 
+  width: 100%;
+  min-height: 500px; 
+  overflow: auto; 
+}
+
+/* Highlight derived columns */
+.overall-score-cell {
+  background-color: #363062 !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+/* .ag-theme-quartz {
+  --ag-cell-horizontal-padding: 10px !important;
+  --ag-cell-vertical-padding: 10px !important;
+} */
+
+
+.ag-theme-quartz .ag-header-cell.derived-value {
+  background-color: #e5e5ff !important;
+  color: rgb(0, 0, 0) !important;
+}
+
+.ag-theme-quartz .ag-header-cell.derived-value:hover {
+  background-color: #e5e5ff !important;
+  color: rgb(0, 0, 0) !important;
+}
+
+.ag-header-cell-label {
+  white-space: pre-line;
+  text-align: center; /* optional: center-align text */
+}
+
+.center-header {
+  text-align: center !important;
+  justify-content: center !important;
+}
+
+/* Cell styles */
+.ag-theme-quartz .custom-cell {
+  padding: 12px;              /* Space inside each cell */
+  text-align: center;         /* Center text horizontally */
+  vertical-align: middle;     /* Center text vertically */
+  border: 4px solid #ffffff;  /* Light gray border for separation */
+  background-color: #fff;     /* Optional: white background for clean look */
+  box-sizing: border-box;     /* Prevent content overflow */
+}
+
+/* Header styles */
+.ag-theme-quartz .custom-header {
+  text-align: center !important;
+  font-weight: bold;
+  background-color: #f5f7fa;
+  border: 1px solid #dee2e6;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Optional: Adjust row height for visual breathing space */
+.ag-theme-quartz .ag-row {
+  min-height: 50px;
+}
+
+.tbu {
+  color: #363062; /* blue color */
+  font-weight: bold;
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px; /* or set to 100% of container if needed */
+}
+
+

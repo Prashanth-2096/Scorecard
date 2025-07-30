@@ -1,0 +1,24 @@
+.landingpage{
+  position:static;
+  top:0;
+  overflow-y:auto;
+  scrollbar-width: none;
+  height: 100vh;
+  margin-top: 50px;
+}
+
+.main-componenet {
+  display: flex;
+}
+
+.main-componenet > *:first-child{
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.content-area{
+  margin-left: 200px;
+  padding: 10px;
+  flex: 1;
+}
+
